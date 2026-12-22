@@ -1,0 +1,5 @@
+- insert:
+    - id: session-log-guard
+      name: '@qingpingwan/dsh-session-log-guard'
+      config:
+        maxRetries: 2

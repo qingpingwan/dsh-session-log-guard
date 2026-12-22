@@ -1,0 +1,44 @@
+{
+  "name": "@qingpingwan/dsh-session-log-guard",
+  "version": "1.0.0",
+  "description": "Prevent malformed streaming tool calls from damaging DSH session logs.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./lib/stream-guard": "./lib/stream-guard.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check lib/stream-guard.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qingpingwan/dsh-session-log-guard.git"
+  },
+  "homepage": "https://github.com/qingpingwan/dsh-session-log-guard",
+  "bugs": {
+    "url": "https://github.com/qingpingwan/dsh-session-log-guard/issues"
+  },
+  "license": "MIT"
+}

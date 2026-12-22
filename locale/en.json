@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session log guard",
+    "description": "Rejects model tool calls with empty IDs or names before their fragments reach the session log. Retries twice by default in the same step; adjust maxRetries in plugin settings, or set it to 0 to disable retries. Normal text and valid tool calls pass through unchanged; DSH shows the error when retries are exhausted. No tool call is fabricated."
+  }
+}
